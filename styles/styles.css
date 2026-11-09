@@ -21,6 +21,7 @@
 }
 
 body {
+  min-width: 1280px;
   font-family: "PT Sans", sans-serif;
   font-size: 18px;
   line-height: 21px;
@@ -118,6 +119,7 @@ body {
   border: none;
   text-align: center;
   border-radius: 4px;
+  cursor: pointer;
 }
 
 .big-size-button {
@@ -144,7 +146,7 @@ body {
 /* оформление кнопок */
 
 .hero-container {
-  background-color: rgb(40, 62, 77);;
+  background-color: #283e4d;;
   background-image: url("../images/icons/image-detail.svg"), url("../images/backgrounds/index-background.jpg");
   background-repeat: no-repeat;
   background-size: 100% auto, cover;
@@ -187,20 +189,12 @@ body {
   padding-top: 80px;
 }
 
-/* Уточнить про использование гридов */
-
 .sedona-advantages-list {
   list-style-type: none;
   margin: 0;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  /* grid-template-areas:
-    "first first first"
-    "second third fourth"
-    "fifth fifth fifth";
-  grid-template-columns: repeat(3, 400px);
-  grid-template-rows: repeat(3, auto); */
 }
 
 .sedona-advantages-item:not(:first-child, :last-child) {
@@ -210,25 +204,11 @@ body {
 }
 
 .sedona-advantages-first {
-  /* grid-area: first; */
   display: flex;
   flex-direction: row-reverse;
 }
 
-/* .sedona-advantages-second {
-  grid-area: second;
-}
-
-.sedona-advantages-third {
-  grid-area: third;
-}
-
-.sedona-advantages-fourth {
-  grid-area: fourth;
-} */
-
 .sedona-advantages-fifth {
-  /* grid-area: fifth; */
   display: flex;
 }
 
@@ -376,8 +356,10 @@ body {
 }
 
 .subscription-form {
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 452px 232px;
+  width: 684px;
+  margin: 0 auto;
   margin-top: 54px;
 }
 
@@ -385,11 +367,10 @@ body {
   font-family: inherit;
   font-size: 18px;
   line-height: 24px;
-  width: 452px;
 }
 
 .subscription-form-button {
-  width: 232px;
+
 }
 
 .hotel-search,.subscription-index, .subscription {
@@ -543,14 +524,31 @@ body {
   padding: 0;
   margin: 0;
   margin-bottom: 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .hotels-item {
   border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+  gap: 16px 20px;
 }
 
 .hotels-item-link {
   text-decoration: none;
+}
+
+.hotels-image-link, .hotels-title-link {
+  grid-column: 1 / -1;
+}
+
+.hotels-item-image {
+  object-fit:cover;
+  display: block;
 }
 
 .hotels-item-title {
@@ -558,18 +556,79 @@ body {
   line-height: 28px;
   font-weight: 700;
   color: #000000;
+  margin: 0;
 }
 
+.hotels-item-type {
+  margin: 0;
+}
+
+.hotels-item-price {
+  margin: 0;
+  justify-self: end;
+}
 .hotels-item-star::before {
   content: url("../images/icons/star.svg");
   display: inline-block;
   width: 18px;
   height: 17px;
 }
+
+.hotels-item-button {
+    padding: 8px 26px;
+    text-decoration: none;
+}
+.hotels-item-favorite {
+  padding: 8px 18px;
+    text-decoration: none;
+}
+
 .hotels-item-score {
   font-size: 16px;
   line-height: 20px;
   text-transform: uppercase;
+  margin: 0;
+  padding: 8px 21px;
+  background-color: #f2f2f2;
+  border-radius: 4px;
+}
+
+.hotels-item-rating {
+    align-self: center;
+    margin: 0;
+}
+
+.stars-one {
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
+  width: calc(1 * 21px);
+  height: 20px;
+}
+
+.stars-two {
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
+  width: calc(2 * 21px);
+  height: 20px;
+}
+
+.stars-three {
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
+  width: calc(3 * 21px);
+  height: 20px;
+}
+.stars-four {
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
+  width: calc(4 * 21px);
+  height: 20px;
+}
+.stars-five {
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
+  width: calc(5 * 21px);
+  height: 20px;
 }
 
 .pagination {
