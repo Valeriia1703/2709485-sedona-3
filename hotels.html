@@ -65,7 +65,7 @@
           <form class="catalog-filters" action="https://echo.htmlacademy.ru/" method="get">
 
             <fieldset class="catalog-filters-group">
-              <legend class="catalog-filters-title">Инфраструктура</legend>
+              <legend class="catalog-filters-title">Инфраструктура:</legend>
               <ul class="catalog-filters-list">
                 <li class="catalog-filters-item">
                   <label class="control" for="control-input-pool">
@@ -89,7 +89,7 @@
 
             </fieldset>
             <fieldset class="catalog-filters-group">
-              <legend class="catalog-filters-title">Тип жилья</legend>
+              <legend class="catalog-filters-title">Тип жилья:</legend>
               <ul class="catalog-filters-list">
                 <li class="catalog-filters-item">
                   <label class="control">
@@ -114,13 +114,17 @@
             </fieldset>
             <fieldset class="catalog-filters-group">
               <legend class="catalog-filters-title">Стоимость, ₽:</legend>
-              <label class="filter-range-control">
-                <input class="catalog-filter-input" type="text" name="min-price" value="0">
-              </label>
+              <div class="price-container">
+                <label class="filter-range-control">
+                  <input class="catalog-filter-input catalog-filter-input-from" type="text" name="min-price" value="0"
+                    placeholder="от">
+                </label>
 
-              <label class="filter-range-control">
-                <input class="catalog-filter-input" type="text" name="max-price" value="9000">
-              </label>
+                <label class="filter-range-control">
+                  <input class="catalog-filter-input catalog-filter-input-to" type="text" name="max-price" value="9000"
+                    placeholder="до">
+                </label>
+              </div>
               <button class="filter-range-toggle-min" type="button">
                 <span class="visually-hidden">Минимальная цена</span>
               </button>
@@ -129,8 +133,10 @@
               </button>
             </fieldset>
 
-            <button class="button small-size-button button-submit button-secondary" type="submit">Применить</button>
-            <button class="button small-size-button button-reset" type="reset">Сбросить</button>
+            <div class="button-container">
+              <button class="button small-size-button button-submit button-secondary" type="submit">Применить</button>
+              <button class="button small-size-button button-reset" type="reset">Сбросить</button>
+            </div>
           </form>
 
         </section>

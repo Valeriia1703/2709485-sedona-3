@@ -357,7 +357,7 @@ body {
 
 .subscription-form {
   display: grid;
-  grid-template-columns: 452px 232px;
+  grid-template-columns: 452px auto;
   width: 684px;
   margin: 0 auto;
   margin-top: 54px;
@@ -367,10 +367,14 @@ body {
   font-family: inherit;
   font-size: 18px;
   line-height: 24px;
+  padding: 14px 0 14px 20px;
+  border: none;
+  background-color: #f2f2f2;
+  border-radius: 4px 0 0 4px;
 }
 
 .subscription-form-button {
-
+  border-radius: 0 4px 4px 0;
 }
 
 .hotel-search,.subscription-index, .subscription {
@@ -410,6 +414,7 @@ body {
 .inner-hotels-header {
   width: 1060px;
   margin: 0 auto;
+  margin-bottom: 40px;
 }
 
 .inner-hotels-title {
@@ -442,11 +447,55 @@ body {
 
 .catalog-filters-group {
   border: none;
+  margin: 0;
+  padding: 0;
+}
+.catalog-filters-group:nth-child(odd) {
+  margin-right: 70px;
+}
+
+.catalog-filters-group:first-child{
+  width: 150px;
+}
+
+.catalog-filters-group:nth-child(2) {
+  width: 150px;
+  margin-right: 140px;
+}
+
+.catalog-filters-group:nth-child(3){
+  width: 288px;
+}
+
+.button-container{
+  width: 191px;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.button-submit {
+  padding: 8px 0;
+  margin-bottom: 32px;
+}
+
+.button-reset {
+  padding: 8px 0;
 }
 
 .catalog-filters-list {
   list-style-type: none;
   padding: 0;
+  margin: 0;
+}
+
+.catalog-filters-item:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.price-container {
+  display: flex;
+  margin-bottom: 36px;
 }
 
 .catalog-filters {
@@ -459,6 +508,8 @@ body {
   font-size: 20px;
   line-height: 24px;
   font-weight: 700;
+  margin-bottom: 32px;
+  padding: 0;
 }
 .control {
   font-size: 18px;
@@ -470,6 +521,18 @@ body {
   font-size: inherit;
   line-height: 24px;
   font-weight: 700;
+  width: 143px;
+  padding: 12px 0 12px 20px;
+  border: none;
+}
+
+.catalog-filter-input-from {
+  margin-right: 2px;
+  border-radius: 4px 0 0 4px;
+}
+
+.catalog-filter-input-to {
+  border-radius: 0 4px 4px 0;
 }
 
 .select-control{
@@ -478,6 +541,11 @@ body {
   font-size: inherit;
   line-height: inherit;
   font-weight: inherit;
+  padding: 11px 0 11px 18px;
+  border: 2px solid #e5e5e5;
+  margin-right: 70px;
+  border-radius: 4px;
+  width: 292px;
 }
 
 .founded-hotels {
@@ -489,6 +557,7 @@ body {
 .sorting-container {
   display: flex;
   margin-bottom: 40px;
+  align-items: center;
 }
 
 .founded-hotels-text {
@@ -566,12 +635,6 @@ body {
 .hotels-item-price {
   margin: 0;
   justify-self: end;
-}
-.hotels-item-star::before {
-  content: url("../images/icons/star.svg");
-  display: inline-block;
-  width: 18px;
-  height: 17px;
 }
 
 .hotels-item-button {
