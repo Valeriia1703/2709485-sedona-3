@@ -121,13 +121,15 @@
               <legend class="catalog-filters-title">Стоимость, ₽:</legend>
               <div class="price-container">
                 <label class="filter-range-control">
-                  <input class="catalog-filter-input catalog-filter-input-from" type="text" name="min-price" value="0"
-                    placeholder="от">
+                  <input class="catalog-filter-input catalog-filter-input-from" type="number" name="min-price"
+                    value="0">
+                  <span class="catalog-filter-input-placeholder">От</span>
                 </label>
 
                 <label class="filter-range-control">
-                  <input class="catalog-filter-input catalog-filter-input-to" type="text" name="max-price" value="9000"
-                    placeholder="до">
+                  <input class="catalog-filter-input catalog-filter-input-to" type="number" name="max-price"
+                    value="9000">
+                  <span class="catalog-filter-input-placeholder">До</span>
                 </label>
               </div>
               <button class="filter-range-toggle-min" type="button">
@@ -155,28 +157,37 @@
               <option value="expensive">Сначала дорогие</option>
             </select>
 
-            <a class="cards-order cards-view-card" href="catalog.html?view=tile" aria-current="page">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
-                fill="none" viewBox="0 0 16 14">
-                <path fill="#000" d="M4 0H0v6h4zM16 0h-4v6h4zM10 0H6v6h4zM4 8H0v6h4zM16 8h-4v6h4zM10 8H6v6h4z" />
-              </svg>
-              <span class="visually-hidden">Показать карточки</span>
-            </a>
-            <a class="cards-order cards-view-big-card" href="catalog.html?view=card">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
-                fill="none" viewBox="0 0 16 14">
-                <path fill="#000" d="M16 12H0v2h16zM14 2v6H2V2zm2-2H0v10h16z" />
-              </svg>
-              <span class="visually-hidden">Показать большие карточки</span>
-            </a>
-            <a class="cards-order cards-view-list" href="catalog.html?view=list">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
-                fill="none" viewBox="0 0 16 14">
-                <path fill="#000"
-                  d="M2 0H0v2h2zM16 0H4v2h12zM2 4H0v2h2zM16 4H4v2h12zM2 8H0v2h2zM16 8H4v2h12zM2 12H0v2h2zM16 12H4v2h12z" />
-              </svg>
-              <span class="visually-hidden">Показать список</span>
-            </a>
+            <ul class="sorting-view">
+              <li class="sorting-view-item">
+                <a class="cards-order cards-view-card" href="catalog.html?view=tile" aria-current="page">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
+                    fill="none" viewBox="0 0 16 14">
+                    <path fill="#000" d="M4 0H0v6h4zM16 0h-4v6h4zM10 0H6v6h4zM4 8H0v6h4zM16 8h-4v6h4zM10 8H6v6h4z" />
+                  </svg>
+                  <span class="visually-hidden">Показать карточки</span>
+                </a>
+              </li>
+              <li class="sorting-view-item">
+                <a class="cards-order cards-view-big-card" href="catalog.html?view=card">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
+                    fill="none" viewBox="0 0 16 14">
+                    <path fill="#000" d="M16 12H0v2h16zM14 2v6H2V2zm2-2H0v10h16z" />
+                  </svg>
+                  <span class="visually-hidden">Показать большие карточки</span>
+                </a>
+              </li>
+              <li class="sorting-view-item">
+                <a class="cards-order cards-view-list" href="catalog.html?view=list">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" aria-hidden="true" focusable="false"
+                    fill="none" viewBox="0 0 16 14">
+                    <path fill="#000"
+                      d="M2 0H0v2h2zM16 0H4v2h12zM2 4H0v2h2zM16 4H4v2h12zM2 8H0v2h2zM16 8H4v2h12zM2 12H0v2h2zM16 12H4v2h12z" />
+                  </svg>
+                  <span class="visually-hidden">Показать список</span>
+                </a>
+              </li>
+
+            </ul>
           </div>
 
           <ul class="hotels-list">
