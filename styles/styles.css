@@ -740,10 +740,16 @@ body {
   font-size: inherit;
   line-height: inherit;
   font-weight: inherit;
-  padding: 11px 0 11px 18px;
+  padding: 14px 0 11px 18px;
   border: 2px solid #e5e5e5;
   border-radius: 4px;
   width: 292px;
+  flex-shrink: 0;
+  appearance: none;
+  cursor: pointer;
+  background-image: url(../images/icons/arrow-selector.svg);
+  background-repeat: no-repeat;
+  background-position: right 18px center;
 }
 
 .founded-hotels {
@@ -754,7 +760,6 @@ body {
   display: flex;
   margin-bottom: 40px;
   align-items: center;
-  flex-wrap: wrap;
   gap: 70px;
 }
 
@@ -770,6 +775,8 @@ body {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+  min-width: 160px;
+  flex-shrink: 0;
 }
 
 .cards-order {
@@ -803,10 +810,12 @@ body {
   list-style-type: none;
   padding: 0;
   margin: 0;
-  margin-bottom: 80px;
+  margin-bottom: 40px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 .hotels-item {
@@ -816,6 +825,7 @@ body {
   grid-template-columns: 1fr 1fr;
   padding: 20px;
   gap: 16px 20px;
+  align-items: center;
 }
 
 .hotels-item-link {
@@ -824,6 +834,7 @@ body {
 
 .hotels-image-link, .hotels-title-link {
   grid-column: 1 / -1;
+  margin-bottom: auto;
 }
 
 .hotels-title-link:hover .hotels-item-title{
@@ -880,6 +891,7 @@ body {
   padding: 8px 21px;
   background-color: #f2f2f2;
   border-radius: 4px;
+  margin-top: auto;
 }
 
 .hotels-item-rating {
@@ -942,7 +954,7 @@ body {
   justify-content: center;
   align-items: center;
   min-width: 60px;
-  height: 60px;
+  min-height: 60px;
   text-align: center;
   border-radius: 4px;
   padding: 12px 10px;
