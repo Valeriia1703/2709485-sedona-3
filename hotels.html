@@ -70,19 +70,23 @@
               <ul class="catalog-filters-list">
                 <li class="catalog-filters-item">
                   <label class="control" for="control-input-pool">
-                    <input class="control-input" id="control-input-pool" type="checkbox" name="pool">
+                    <input class="visually-hidden control-input" id="control-input-pool" type="checkbox" name="pool">
+                    <span class="control-mark-checkbox"></span>
                     Бассейн
                   </label>
                 </li>
                 <li class="catalog-filters-item">
                   <label class="control" for="control-input-parking">
-                    <input class="control-input" id="control-input-parking" type="checkbox" name="parking">
+                    <input class="visually-hidden control-input" id="control-input-parking" type="checkbox"
+                      name="parking">
+                    <span class="control-mark-checkbox"></span>
                     Парковка
                   </label>
                 </li>
                 <li class="catalog-filters-item">
                   <label class="control" for="control-input-wifi">
-                    <input class="control-input" id="control-input-wifi" type="checkbox" name="wi-fi">
+                    <input class="visually-hidden control-input" id="control-input-wifi" type="checkbox" name="wi-fi">
+                    <span class="control-mark-checkbox"></span>
                     Wi-Fi
                   </label>
                 </li>
@@ -94,20 +98,25 @@
               <ul class="catalog-filters-list">
                 <li class="catalog-filters-item">
                   <label class="control">
-                    <input class="control-input" id="control-input-hotel" type="radio" name="type-of-accommodation"
-                      value="hotel" checked>
+                    <input class="visually-hidden control-input" id="control-input-hotel" type="radio"
+                      name="type-of-accommodation" value="hotel" checked>
+                    <span class="control-mark-radio"></span>
                     Гостиница
                   </label>
                 </li>
                 <li class="catalog-filters-item">
                   <label class="control">
-                    <input class="control-input" type="radio" name="type-of-accommodation" value="motel">
+                    <input class="visually-hidden control-input" type="radio" name="type-of-accommodation"
+                      value="motel">
+                    <span class="control-mark-radio"></span>
                     Мотель
                   </label>
                 </li>
                 <li class="catalog-filters-item">
                   <label class="control">
-                    <input class="control-input" type="radio" name="type-of-accommodation" value="apartments">
+                    <input class="visually-hidden control-input" type="radio" name="type-of-accommodation"
+                      value="apartments">
+                    <span class="control-mark-radio"></span>
                     Апартаменты
                   </label>
                 </li>
@@ -128,12 +137,17 @@
                   <span class="catalog-filter-input-placeholder">До</span>
                 </label>
               </div>
-              <button class="filter-range-toggle-min" type="button">
-                <span class="visually-hidden">Минимальная цена</span>
-              </button>
-              <button class="filter-range-toggle-max" type="button">
-                <span class="visually-hidden">Максимальная цена</span>
-              </button>
+              <div class="filter-range">
+                <div class="filter-range-bar" style="left: 0; width: 226px;">
+                  <button class="filter-range-toggle filter-range-toggle-min" type="button">
+                    <span class="visually-hidden">Минимальная цена</span>
+                  </button>
+                  <button class="filter-range-toggle filter-range-toggle-max" type="button">
+                    <span class="visually-hidden">Максимальная цена</span>
+                  </button>
+                </div>
+              </div>
+
             </fieldset>
 
             <div class="button-container">
