@@ -94,8 +94,13 @@ body {
   margin-right: 30px;
 }
 
+.page-header-logo-link:hover,
 .page-header-logo-link:focus {
-  outline: none;
+  opacity: 0.6;
+}
+
+.page-header-logo-link:active {
+  opacity: 0.3;
 }
 
 .page-header-logo-image {
@@ -122,7 +127,6 @@ body {
 
 .navigation-link:focus {
   color: #756257;
-  outline: none;
 }
 
 .navigation-link:active {
@@ -167,6 +171,8 @@ body {
   position: absolute;
   top: 18%;
   right: 10%;
+  min-width: 20px;
+  text-align: center;
 }
 
 .navigation-link-user:not(.button):hover {
@@ -175,7 +181,6 @@ body {
 
 .navigation-link-user:not(.button):focus {
   opacity: 0.6;
-  outline: none;
 }
 
 .navigation-link-user:not(.button):active {
@@ -626,7 +631,7 @@ body {
 }
 
 .breadcrumbs-item-link[href]:focus {
-  outline: none;
+  opacity: 0.6;
 }
 
 .breadcrumbs-item-link[href]:active {
@@ -798,6 +803,8 @@ body {
   padding: 12px 40px 12px 20px;
   border: none;
   background-color: #f2f2f2;
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
 
 .catalog-filter-input:hover,
@@ -863,12 +870,18 @@ body {
   cursor: pointer;
 }
 
-.filter-range-toggle:active {
-  outline: 2px solid #83b3d3;
+.filter-range-toggle:hover {
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.25);
 }
 
 .filter-range-toggle:focus {
   outline: 3px solid #83b3d3;
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.25);
+}
+
+.filter-range-toggle:active {
+  outline: 2px solid #83b3d3;
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.25);
 }
 
 .filter-range-toggle-min {
@@ -897,15 +910,16 @@ body {
   background-image: url(../images/icons/arrow-selector.svg);
   background-repeat: no-repeat;
   background-position: right 18px center;
+  background-color: #ffffff;
 }
 
 .select-control:hover,
 .select-control:focus {
-  border-color: #68A2CA;
+  border-color: #68a2ca;
 }
 
 .select-control:focus {
-  outline: none
+  outline: #68a2ca
 }
 
 .select-control:disabled {
@@ -949,6 +963,20 @@ body {
   justify-content: center;
   border: 2px solid #e5e5e5;
   border-radius: 4px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.cards-view-card {
+  background-image: url("../images/icons/cards.svg");
+}
+
+.cards-view-big-card {
+  background-image: url("../images/icons/big-cards.svg");
+}
+
+.cards-view-list {
+  background-image: url("../images/icons/list.svg");
 }
 
 .cards-order[aria-current="page"] {
@@ -1005,12 +1033,12 @@ body {
   color: #756257;
 }
 
-.hotels-title-link:focus{
-  outline: none;
-}
-
 .hotels-title-link:active .hotels-item-title {
   color: rgba(117, 97, 87, 0.3);
+}
+
+.hotels-image-link:hover .hotels-item-image{
+  opacity: 0.6;
 }
 
 
@@ -1057,41 +1085,31 @@ body {
 }
 
 .hotels-item-rating {
-    align-self: center;
-    margin: 0;
+  align-self: center;
+  margin: 0;
+  height: 20px;
+  background-image: url("../images/icons/star.svg");
+  background-repeat: space;
 }
 
 .stars-one {
-  background-image: url("../images/icons/star.svg");
-  background-repeat: space;
   width: calc(1 * 21px);
-  height: 20px;
 }
 
 .stars-two {
-  background-image: url("../images/icons/star.svg");
-  background-repeat: space;
   width: calc(2 * 21px);
-  height: 20px;
 }
 
 .stars-three {
-  background-image: url("../images/icons/star.svg");
-  background-repeat: space;
   width: calc(3 * 21px);
-  height: 20px;
 }
+
 .stars-four {
-  background-image: url("../images/icons/star.svg");
-  background-repeat: space;
   width: calc(4 * 21px);
-  height: 20px;
 }
+
 .stars-five {
-  background-image: url("../images/icons/star.svg");
-  background-repeat: space;
   width: calc(5 * 21px);
-  height: 20px;
 }
 
 .pagination {
@@ -1156,7 +1174,7 @@ body {
   text-transform: uppercase;
   color: #000000;
   text-decoration: none;
-  width: 331px;
+  width: 350px;
 }
 
 .page-footer-logo-link {
@@ -1171,7 +1189,6 @@ body {
 .page-footer-phone-link:focus,
 .page-footer-logo-link:focus {
   color: #756157;
-  outline: none;
 }
 
 .page-footer-phone-link:active,
@@ -1198,7 +1215,6 @@ body {
 .page-footer-social-link:hover,
 .page-footer-social-link:focus{
   color: #68a2ca;
-  outline: none;
 }
 
 .page-footer-social-link:active {
@@ -1428,6 +1444,8 @@ body {
   text-align: center;
   padding: 14px 2px;
   border-radius: 4px;
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
 .modal-seacrh-counter::-webkit-inner-spin-button,
 .modal-seacrh-counter::-webkit-outer-spin-button {
@@ -1452,10 +1470,6 @@ body {
   padding: 0;
   margin: 0;
   display: block;
-}
-
-.tooltip-toggle:focus {
-  outline: none;
 }
 
 .tooltip-icon {
